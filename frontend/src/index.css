@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ss-navy: #0D1633;
+    --ss-navy-hover: #162247;
+    --ss-navy-active: #1A2750;
+    --ss-cream: #FAF9F4;
+    --ss-surface: #FFFFFF;
+    --ss-border: #EAE8DF;
+    --ss-emerald: #009966;
+    --ss-emerald-hover: #007F55;
+    --ss-mint-soft: #E6F7F1;
+    --ss-mint-bar: #A7E9CF;
+    --ss-amber-soft: #FEF3C7;
+    --ss-amber-text: #92400E;
+    --ss-muted: #64748B;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--ss-cream);
+    color: var(--ss-navy);
+  }
+}
