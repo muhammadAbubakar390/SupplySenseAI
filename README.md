@@ -22,7 +22,7 @@ Enter the email and password manually on the **Portal Login** screen.
 | **Administrator** | M. Abubakar | `admin@supplysense.ai` | `Password@123` | Full access: manage users & roles, products, categories, suppliers, inventory, stock movements, and sales imports |
 | **Inventory Manager** | Ms Laiba | `inventory@supplysense.ai` | `Password@123` | Manage products & categories, manage inventory allocations (reserved/incoming), record stock receipts/dispatches/adjustments |
 | **Purchasing Officer** | Noor-ul-ain Iqbal | `purchasing@supplysense.ai` | `Password@123` | Create, edit, and activate/deactivate suppliers; link suppliers to products with unit cost, lead time, and MOQ |
-| **Data Import User** | Ayesha Khan | `salesdata@supplysense.ai` | `Password@123` | Upload `.csv` / `.xlsx` / `.xls` sales files, inspect validation previews, detect duplicates, and confirm imports |
+| **Data Import User** | Iqra Shahzad | `salesdata@supplysense.ai` | `Password@123` | Upload `.csv` / `.xlsx` / `.xls` sales files, inspect validation previews, detect duplicates, and confirm imports |
 
 > **Tip:** Administrators can create additional users or reassign roles anytime under **Settings & Access → Users & Role Permissions → Add team member**.
 
